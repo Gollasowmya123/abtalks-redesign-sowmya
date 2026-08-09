@@ -1,6 +1,14 @@
+<<<<<<< HEAD
 {
   "name": "Sowmya",
   "track": "Frontend Development",
   "currentDay": 12,
   "streak": 12
+=======
+{
+  "name": "Sowmya",
+  "track": "Frontend Development",
+  "currentDay": 12,
+  "streak": 12
+>>>>>>> 983abdd (fix imports)
 }
